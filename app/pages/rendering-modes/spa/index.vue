@@ -23,7 +23,6 @@ defineRouteRules({
   // It is available mode but atm there is open issue regarding types missmatch
   // https://github.com/nuxt/nuxt/issues/33288
   // eslint-disable-next-line @typescript-eslint/ban-ts-comment
-  // @ts-expect-error
   ssr: false,
 });
 
